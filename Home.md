@@ -19,7 +19,7 @@ git add .
 
 ### 5️⃣ 填寫變更訊息
 ```bash
-git commit -m "update country-integrate.py"
+git commit -m "訊息名稱"
 ```
 
 ### 6️⃣ 將變更推送到 GitHub
