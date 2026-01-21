@@ -2,7 +2,7 @@
 
 ### 1️⃣ 複製專案到本地端
 ```bash
-git clone https://github.com/joechou88/Datastream-variable-integrate.git
+git clone https://github.com/joechou88/Datastream-variable-organize.git
 ```
 
 ### 2️⃣ 移動到.../Datastream-variable-integrate 資料夾裡
