@@ -5,9 +5,9 @@
 git clone https://github.com/joechou88/Datastream-variable-organize.git
 ```
 
-### 2️⃣ 移動到.../Datastream-variable-integrate 資料夾裡
+### 2️⃣ 移動到.../Datastream-variable-organize 資料夾裡
 ```bash
-cd Datastream-variable-integrate
+cd Datastream-variable-organize
 ```
 
 ### 3️⃣ 開始修改程式
