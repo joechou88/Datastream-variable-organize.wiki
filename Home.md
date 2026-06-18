@@ -27,6 +27,11 @@ git commit -m "訊息名稱"
 git push origin main
 ```
 
+### 🔄 取消上次 push + commit
+```bash
+git reset HEAD~1
+```
+
 ### 🔄 下次再修改程式前（建議先同步遠端）
 先把 GitHub 上的最新變更拉下來，可降低 conflict 發生機率
 ```bash
